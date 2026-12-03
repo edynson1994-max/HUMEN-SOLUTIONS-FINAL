@@ -3,9 +3,9 @@
   "atribucion": "Banco Central de Reserva del Perú (BCRP).",
   "dataset_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
   "tipo_cambio": {
-    "periodo": "30.Nov.26",
-    "compra": 3.467,
-    "venta": 3.469,
+    "periodo": "01.Dic.26",
+    "compra": 3.469,
+    "venta": 3.472,
     "unidad": "S/ por US$",
     "descripcion": "Tipo de cambio interbancario, BCRP"
   },
@@ -26,5 +26,5 @@
     "tasa_referencia",
     "inflacion"
   ],
-  "generado_en": "2026-12-02T11:40:15Z"
+  "generado_en": "2026-12-03T15:44:11Z"
 }
