@@ -3,9 +3,9 @@
   "atribucion": "Banco Central de Reserva del Perú (BCRP).",
   "dataset_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
   "tipo_cambio": {
-    "periodo": "01.Dic.26",
-    "compra": 3.469,
-    "venta": 3.472,
+    "periodo": "03.Dic.26",
+    "compra": 3.472,
+    "venta": 3.474,
     "unidad": "S/ por US$",
     "descripcion": "Tipo de cambio interbancario, BCRP"
   },
@@ -15,9 +15,9 @@
     "descripcion": "Tasa de Referencia de la Política Monetaria, BCRP"
   },
   "inflacion": {
-    "periodo": "Oct.2026",
-    "variacion_mensual_pct": 0.57,
-    "variacion_12_meses_pct": 5.25,
+    "periodo": "Nov.2026",
+    "variacion_mensual_pct": 1.08,
+    "variacion_12_meses_pct": 6.27,
     "descripcion": "IPC Lima Metropolitana (INEI, vía BCRP)"
   },
   "estado": "ok",
@@ -26,5 +26,5 @@
     "tasa_referencia",
     "inflacion"
   ],
-  "generado_en": "2026-12-03T15:44:11Z"
+  "generado_en": "2026-12-04T21:25:07Z"
 }
