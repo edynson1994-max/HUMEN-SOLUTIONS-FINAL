@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-06T17:57:40Z",
+  "generado_en": "2026-12-14T01:57:27Z",
   "categoria": "Economía y Finanzas",
   "total_catalogo": 505,
   "total_datasets_portal": 4651,
@@ -1030,7 +1030,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-soles-carreteras-organismo-supervisor-de-la-inversi%C3%B3n-en-infraestructura-de",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:51",
       "estado": "ok",
-      "filas": 64714,
+      "filas": 65718,
       "formato": null
     },
     {
@@ -1041,7 +1041,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-d%C3%B3lares-aeropuertos-organismo-supervisor-de-la-inversi%C3%B3n-en-infraestructura",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:20",
       "estado": "ok",
-      "filas": 45349,
+      "filas": 45896,
       "formato": null
     },
     {
@@ -1052,7 +1052,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-dolares-puertos-concesionados-organismo-supervisor-de-la-inversi%C3%B3n-en",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:37",
       "estado": "ok",
-      "filas": 4028,
+      "filas": 4066,
       "formato": null
     },
     {
@@ -1063,7 +1063,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-soles-puertos-concesionados-organismo-supervisor-de-la-inversi%C3%B3n-en",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:37",
       "estado": "ok",
-      "filas": 2389,
+      "filas": 2395,
       "formato": null
     },
     {
@@ -1074,7 +1074,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-soles-metro-de-lima-organismo-supervisor-de-la-inversi%C3%B3n-en-infraestructura",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:37",
       "estado": "ok",
-      "filas": 309,
+      "filas": 314,
       "formato": null
     },
     {
@@ -1096,7 +1096,7 @@
       "dataset_url": "https://www.datosabiertos.gob.pe/dataset/recaudaci%C3%B3n-en-soles-ferrocarril-organismo-supervisor-de-la-inversi%C3%B3n-en-infraestructura-de",
       "fecha_modificacion_portal": "Vie, 07/03/2026 - 15:24",
       "estado": "ok",
-      "filas": 761,
+      "filas": 772,
       "formato": null
     },
     {

@@ -14,26 +14,8 @@
     "TIPO DE INGRESO",
     "IMPORTE S/."
   ],
-  "filas_leidas": 761,
+  "filas_leidas": 772,
   "muestra": [
-    {
-      "ANIO": "2019",
-      "MES": "1",
-      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
-      "CONCESION": "FERROCARRIL DEL CENTRO",
-      "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ACCESO A LA VÍA",
-      "IMPORTE S/.": "2087074.07"
-    },
-    {
-      "ANIO": "2019",
-      "MES": "1",
-      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
-      "CONCESION": "FERROCARRIL DEL CENTRO",
-      "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ALQUILER DE ESPACIOS A OPERADORES Y TERCEROS",
-      "IMPORTE S/.": "1892520.31"
-    },
     {
       "ANIO": "2019",
       "MES": "1",
@@ -49,8 +31,26 @@
       "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
       "CONCESION": "FERROCARRIL DEL CENTRO",
       "SIGLAS CONCESION": "FCE",
+      "TIPO DE INGRESO": "ACCESO A LA VÍA",
+      "IMPORTE S/.": "2087074.07"
+    },
+    {
+      "ANIO": "2019",
+      "MES": "1",
+      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
+      "CONCESION": "FERROCARRIL DEL CENTRO",
+      "SIGLAS CONCESION": "FCE",
       "TIPO DE INGRESO": "OTROS INGRESOS",
       "IMPORTE S/.": "56060.7"
+    },
+    {
+      "ANIO": "2019",
+      "MES": "1",
+      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
+      "CONCESION": "FERROCARRIL DEL CENTRO",
+      "SIGLAS CONCESION": "FCE",
+      "TIPO DE INGRESO": "ALQUILER DE ESPACIOS A OPERADORES Y TERCEROS",
+      "IMPORTE S/.": "1892520.31"
     },
     {
       "ANIO": "2019",
@@ -85,8 +85,8 @@
       "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
       "CONCESION": "FERROCARRIL DEL CENTRO",
       "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ALQUILER DE ESPACIOS A OPERADORES Y TERCEROS",
-      "IMPORTE S/.": "1558132.25"
+      "TIPO DE INGRESO": "ALQUILER. MATERIAL TRACTIVO Y RODANTE",
+      "IMPORTE S/.": "8780.4"
     },
     {
       "ANIO": "2019",
@@ -94,8 +94,8 @@
       "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
       "CONCESION": "FERROCARRIL DEL CENTRO",
       "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ALQUILER. MATERIAL TRACTIVO Y RODANTE",
-      "IMPORTE S/.": "8780.4"
+      "TIPO DE INGRESO": "ALQUILER DE ESPACIOS A OPERADORES Y TERCEROS",
+      "IMPORTE S/.": "1558132.25"
     },
     {
       "ANIO": "2019",
@@ -148,17 +148,8 @@
       "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
       "CONCESION": "FERROCARRIL DEL CENTRO",
       "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "OTROS INGRESOS",
-      "IMPORTE S/.": "75205.88"
-    },
-    {
-      "ANIO": "2019",
-      "MES": "3",
-      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
-      "CONCESION": "FERROCARRIL DEL CENTRO",
-      "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ALQUILER. MATERIAL TRACTIVO Y RODANTE",
-      "IMPORTE S/.": "10253.92"
+      "TIPO DE INGRESO": "ACCESO A LA VÍA",
+      "IMPORTE S/.": "1614063.22"
     },
     {
       "ANIO": "2019",
@@ -175,8 +166,17 @@
       "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
       "CONCESION": "FERROCARRIL DEL CENTRO",
       "SIGLAS CONCESION": "FCE",
-      "TIPO DE INGRESO": "ACCESO A LA VÍA",
-      "IMPORTE S/.": "1614063.22"
+      "TIPO DE INGRESO": "ALQUILER. MATERIAL TRACTIVO Y RODANTE",
+      "IMPORTE S/.": "10253.92"
+    },
+    {
+      "ANIO": "2019",
+      "MES": "3",
+      "ENTIDAD PRESTADORA": "FERROVÍAS CENTRAL ANDINA S.A.",
+      "CONCESION": "FERROCARRIL DEL CENTRO",
+      "SIGLAS CONCESION": "FCE",
+      "TIPO DE INGRESO": "OTROS INGRESOS",
+      "IMPORTE S/.": "75205.88"
     },
     {
       "ANIO": "2019",
@@ -198,12 +198,12 @@
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-11-29T18:45:47Z",
+  "generado_en": "2026-12-14T01:54:30Z",
   "cambio_vs_corrida_anterior": {
-    "tipo": "sin_cambio",
+    "tipo": "aumento",
     "filas_antes": 761,
-    "filas_despues": 761,
-    "diferencia": 0,
-    "diferencia_pct": 0.0
+    "filas_despues": 772,
+    "diferencia": 11,
+    "diferencia_pct": 1.45
   }
 }

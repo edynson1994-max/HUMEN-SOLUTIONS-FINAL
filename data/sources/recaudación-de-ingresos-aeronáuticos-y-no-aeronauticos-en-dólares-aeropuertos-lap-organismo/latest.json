@@ -75,9 +75,9 @@
       "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
       "AEROPUERTO": "LIMA",
       "SIGLAS AEROPUERTO": "LIM",
-      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
+      "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
       "MONEDA": "DOLARES",
-      "IMPORTE": "22734562.89"
+      "IMPORTE": "8390589.1"
     },
     {
       "ANIO": "2019",
@@ -87,9 +87,9 @@
       "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
       "AEROPUERTO": "LIMA",
       "SIGLAS AEROPUERTO": "LIM",
-      "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
+      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
       "MONEDA": "DOLARES",
-      "IMPORTE": "8390589.1"
+      "IMPORTE": "22734562.89"
     },
     {
       "ANIO": "2019",
@@ -123,9 +123,9 @@
       "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
       "AEROPUERTO": "LIMA",
       "SIGLAS AEROPUERTO": "LIM",
-      "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
+      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
       "MONEDA": "DOLARES",
-      "IMPORTE": "8933546.99"
+      "IMPORTE": "24668516.42"
     },
     {
       "ANIO": "2019",
@@ -135,21 +135,9 @@
       "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
       "AEROPUERTO": "LIMA",
       "SIGLAS AEROPUERTO": "LIM",
-      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
-      "MONEDA": "DOLARES",
-      "IMPORTE": "24668516.42"
-    },
-    {
-      "ANIO": "2019",
-      "MES": "6",
-      "ENTIDAD_PRESTADORA": "LIMA AIRPORT PARTNERS",
-      "SIGLAS CONCESION": "LAP",
-      "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
-      "AEROPUERTO": "LIMA",
-      "SIGLAS AEROPUERTO": "LIM",
       "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
       "MONEDA": "DOLARES",
-      "IMPORTE": "8575725.54"
+      "IMPORTE": "8933546.99"
     },
     {
       "ANIO": "2019",
@@ -165,15 +153,15 @@
     },
     {
       "ANIO": "2019",
-      "MES": "7",
+      "MES": "6",
       "ENTIDAD_PRESTADORA": "LIMA AIRPORT PARTNERS",
       "SIGLAS CONCESION": "LAP",
       "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
       "AEROPUERTO": "LIMA",
       "SIGLAS AEROPUERTO": "LIM",
-      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
+      "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
       "MONEDA": "DOLARES",
-      "IMPORTE": "25856765.53"
+      "IMPORTE": "8575725.54"
     },
     {
       "ANIO": "2019",
@@ -186,6 +174,18 @@
       "TIPO_INGRESO": "INGRESOS NO AERONÁUTICOS",
       "MONEDA": "DOLARES",
       "IMPORTE": "9146390.55"
+    },
+    {
+      "ANIO": "2019",
+      "MES": "7",
+      "ENTIDAD_PRESTADORA": "LIMA AIRPORT PARTNERS",
+      "SIGLAS CONCESION": "LAP",
+      "CONCESION": "AEROPUERTO INTERNACIONAL JORGE CHÁVEZ",
+      "AEROPUERTO": "LIMA",
+      "SIGLAS AEROPUERTO": "LIM",
+      "TIPO_INGRESO": "INGRESOS AERONÁUTICOS",
+      "MONEDA": "DOLARES",
+      "IMPORTE": "25856765.53"
     },
     {
       "ANIO": "2019",
@@ -261,7 +261,7 @@
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-11-29T18:46:02Z",
+  "generado_en": "2026-12-14T01:54:44Z",
   "cambio_vs_corrida_anterior": {
     "tipo": "sin_cambio",
     "filas_antes": 184,

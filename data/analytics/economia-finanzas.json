@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-06T17:57:40Z",
+  "generado_en": "2026-12-14T01:57:26Z",
   "catalogo": {
     "categoria": "Economía y Finanzas",
     "total_datasets_portal": 4651,
@@ -18,8 +18,8 @@
   },
   "filas": {
     "total_datasets_con_filas_ok": 225,
-    "total_filas_ok": 9304503,
-    "promedio_filas_ok": 41353.3,
+    "total_filas_ok": 9306114,
+    "promedio_filas_ok": 41360.5,
     "mediana_filas_ok": 2768,
     "ranking_mas_filas": [
       {
@@ -85,8 +85,69 @@
     ]
   },
   "variaciones": {
-    "total_con_variacion_detectada": 0,
-    "ranking_mayor_aumento_pct": [],
+    "total_con_variacion_detectada": 6,
+    "ranking_mayor_aumento_pct": [
+      {
+        "dataset_id": "recaudación-en-soles-metro-de-lima-organismo-supervisor-de-la-inversión-en-infraestructura",
+        "titulo": "Recaudación en Soles - METRO DE LIMA - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 309,
+        "filas_despues": 314,
+        "diferencia": 5,
+        "diferencia_pct": 1.62
+      },
+      {
+        "dataset_id": "recaudación-en-soles-carreteras-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+        "titulo": "Recaudación en Soles - CARRETERAS- Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público - OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 64714,
+        "filas_despues": 65718,
+        "diferencia": 1004,
+        "diferencia_pct": 1.55
+      },
+      {
+        "dataset_id": "recaudación-en-soles-ferrocarril-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+        "titulo": "Recaudación en Soles - FERROCARRIL - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 761,
+        "filas_despues": 772,
+        "diferencia": 11,
+        "diferencia_pct": 1.45
+      },
+      {
+        "dataset_id": "recaudación-en-dólares-aeropuertos-organismo-supervisor-de-la-inversión-en-infraestructura",
+        "titulo": "Recaudación en Dólares - AEROPUERTOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 45349,
+        "filas_despues": 45896,
+        "diferencia": 547,
+        "diferencia_pct": 1.21
+      },
+      {
+        "dataset_id": "recaudación-en-dolares-puertos-concesionados-organismo-supervisor-de-la-inversión-en",
+        "titulo": "Recaudación en Dolares - PUERTOS CONCESIONADOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 4028,
+        "filas_despues": 4066,
+        "diferencia": 38,
+        "diferencia_pct": 0.94
+      },
+      {
+        "dataset_id": "recaudación-en-soles-puertos-concesionados-organismo-supervisor-de-la-inversión-en",
+        "titulo": "Recaudación en Soles - PUERTOS CONCESIONADOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+        "tipo": "aumento",
+        "filas_antes": 2389,
+        "filas_despues": 2395,
+        "diferencia": 6,
+        "diferencia_pct": 0.25
+      }
+    ],
     "ranking_mayor_disminucion_pct": []
   },
   "tendencias": {

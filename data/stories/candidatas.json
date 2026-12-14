@@ -1,10 +1,10 @@
 {
-  "generado_en": "2026-12-06T17:57:40Z",
+  "generado_en": "2026-12-14T01:57:27Z",
   "fuentes": {
-    "analytics_generado_en": "2026-12-06T17:57:40Z",
-    "cambios_generado_en": "2026-12-06T17:57:40Z"
+    "analytics_generado_en": "2026-12-14T01:57:26Z",
+    "cambios_generado_en": "2026-12-14T01:57:26Z"
   },
-  "total_candidatas": 4,
+  "total_candidatas": 7,
   "candidatas": [
     {
       "id": "mas_datos-pensionistas-y-beneficiarios-del-sistema-nacional-de-pensiones-decreto-ley-n°-19990-22",
@@ -55,6 +55,54 @@
       },
       "resumen_estructurado": "Perú en Datos conoce 505 datasets de Economía y Finanzas de los 4651 que tiene registrados el Portal Nacional de Datos Abiertos (descubrimiento completo).",
       "prioridad": 505
+    },
+    {
+      "id": "mayor_aumento-recaudación-en-soles-metro-de-lima-organismo-supervisor-de-la-inversión-en-infraestructura",
+      "tipo": "mayor_aumento",
+      "dataset_id": "recaudación-en-soles-metro-de-lima-organismo-supervisor-de-la-inversión-en-infraestructura",
+      "titulo": "Recaudación en Soles - METRO DE LIMA - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+      "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+      "hechos": {
+        "dataset_id": "recaudación-en-soles-metro-de-lima-organismo-supervisor-de-la-inversión-en-infraestructura",
+        "filas_antes": 309,
+        "filas_despues": 314,
+        "diferencia": 5,
+        "diferencia_pct": 1.62
+      },
+      "resumen_estructurado": "\"Recaudación en Soles - METRO DE LIMA - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN\" (Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN) aumentó de 309 a 314 filas (+1,6%) en su última sincronización.",
+      "prioridad": 1.62
+    },
+    {
+      "id": "mayor_aumento-recaudación-en-soles-carreteras-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+      "tipo": "mayor_aumento",
+      "dataset_id": "recaudación-en-soles-carreteras-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+      "titulo": "Recaudación en Soles - CARRETERAS- Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público - OSITRAN",
+      "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+      "hechos": {
+        "dataset_id": "recaudación-en-soles-carreteras-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+        "filas_antes": 64714,
+        "filas_despues": 65718,
+        "diferencia": 1004,
+        "diferencia_pct": 1.55
+      },
+      "resumen_estructurado": "\"Recaudación en Soles - CARRETERAS- Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público - OSITRAN\" (Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN) aumentó de 64714 a 65718 filas (+1,6%) en su última sincronización.",
+      "prioridad": 1.55
+    },
+    {
+      "id": "mayor_aumento-recaudación-en-soles-ferrocarril-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+      "tipo": "mayor_aumento",
+      "dataset_id": "recaudación-en-soles-ferrocarril-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+      "titulo": "Recaudación en Soles - FERROCARRIL - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
+      "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
+      "hechos": {
+        "dataset_id": "recaudación-en-soles-ferrocarril-organismo-supervisor-de-la-inversión-en-infraestructura-de",
+        "filas_antes": 761,
+        "filas_despues": 772,
+        "diferencia": 11,
+        "diferencia_pct": 1.45
+      },
+      "resumen_estructurado": "\"Recaudación en Soles - FERROCARRIL - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN\" (Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN) aumentó de 761 a 772 filas (+1,4%) en su última sincronización.",
+      "prioridad": 1.45
     }
   ]
 }

@@ -19,7 +19,7 @@
     "NRO_EJES",
     "MONTO_TOTAL"
   ],
-  "filas_leidas": 64714,
+  "filas_leidas": 65718,
   "muestra": [
     {
       "ANIO": "2019",
@@ -41,13 +41,13 @@
       "ENTIDAD_PRESTADORA": "CONCESIONARIA VIAL DEL SOL S.A.",
       "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
       "SIGLAS": "ASO",
-      "PEAJE": "Mórrope",
+      "PEAJE": "Sullana",
       "TIPO_RECAUDACION": "Efectivo",
       "TIPO_TARIFA": "Tarifa Normal",
       "TIPO_VEHICULO": "PESADO",
       "TIPO_EJE_VEH": "EJE VEHICULO",
       "NRO_EJES": "3 ejes",
-      "MONTO_TOTAL": "230972.8"
+      "MONTO_TOTAL": "414176.4"
     },
     {
       "ANIO": "2019",
@@ -60,8 +60,8 @@
       "TIPO_TARIFA": "Tarifa No Efectivo",
       "TIPO_VEHICULO": "PESADO",
       "TIPO_EJE_VEH": "EJE VEHICULO",
-      "NRO_EJES": "4 ejes",
-      "MONTO_TOTAL": "861"
+      "NRO_EJES": "7 ejes",
+      "MONTO_TOTAL": "356.4"
     },
     {
       "ANIO": "2019",
@@ -251,20 +251,6 @@
       "ENTIDAD_PRESTADORA": "CONCESIONARIA VIAL DEL SOL S.A.",
       "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
       "SIGLAS": "ASO",
-      "PEAJE": "Sullana",
-      "TIPO_RECAUDACION": "Efectivo",
-      "TIPO_TARIFA": "Tarifa Normal",
-      "TIPO_VEHICULO": "PESADO",
-      "TIPO_EJE_VEH": "EJE VEHICULO",
-      "NRO_EJES": "3 ejes",
-      "MONTO_TOTAL": "414176.4"
-    },
-    {
-      "ANIO": "2019",
-      "MES": "1",
-      "ENTIDAD_PRESTADORA": "CONCESIONARIA VIAL DEL SOL S.A.",
-      "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
-      "SIGLAS": "ASO",
       "PEAJE": "Pacanguilla",
       "TIPO_RECAUDACION": "No Efectivo",
       "TIPO_TARIFA": "Tarifa No Efectivo",
@@ -279,13 +265,13 @@
       "ENTIDAD_PRESTADORA": "CONCESIONARIA VIAL DEL SOL S.A.",
       "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
       "SIGLAS": "ASO",
-      "PEAJE": "Mórrope",
+      "PEAJE": "Sullana",
       "TIPO_RECAUDACION": "Efectivo",
       "TIPO_TARIFA": "Tarifa Normal",
       "TIPO_VEHICULO": "PESADO",
       "TIPO_EJE_VEH": "EJE VEHICULO",
-      "NRO_EJES": "7 ejes",
-      "MONTO_TOTAL": "6703.6"
+      "NRO_EJES": "6 ejes",
+      "MONTO_TOTAL": "797818.1"
     },
     {
       "ANIO": "2019",
@@ -294,21 +280,35 @@
       "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
       "SIGLAS": "ASO",
       "PEAJE": "Mórrope",
-      "TIPO_RECAUDACION": "Efectivo",
-      "TIPO_TARIFA": "Tarifa Normal",
+      "TIPO_RECAUDACION": "No Efectivo",
+      "TIPO_TARIFA": "Tarifa No Efectivo",
       "TIPO_VEHICULO": "PESADO",
       "TIPO_EJE_VEH": "EJE VEHICULO",
-      "NRO_EJES": "2 ejes",
-      "MONTO_TOTAL": "109136.5"
+      "NRO_EJES": "4 ejes",
+      "MONTO_TOTAL": "861"
+    },
+    {
+      "ANIO": "2019",
+      "MES": "1",
+      "ENTIDAD_PRESTADORA": "CONCESIONARIA VIAL DEL SOL S.A.",
+      "CONCESION": "Autopista del Sol  Tramo Trujillo-Sullana",
+      "SIGLAS": "ASO",
+      "PEAJE": "Bayovar",
+      "TIPO_RECAUDACION": "No Efectivo",
+      "TIPO_TARIFA": "Tarifa No Efectivo",
+      "TIPO_VEHICULO": "PESADO",
+      "TIPO_EJE_VEH": "EJE VEHICULO",
+      "NRO_EJES": "7 ejes",
+      "MONTO_TOTAL": "253.5"
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-11-29T18:45:26Z",
+  "generado_en": "2026-12-14T01:54:10Z",
   "cambio_vs_corrida_anterior": {
-    "tipo": "sin_cambio",
+    "tipo": "aumento",
     "filas_antes": 64714,
-    "filas_despues": 64714,
-    "diferencia": 0,
-    "diferencia_pct": 0.0
+    "filas_despues": 65718,
+    "diferencia": 1004,
+    "diferencia_pct": 1.55
   }
 }

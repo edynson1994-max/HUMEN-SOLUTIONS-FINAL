@@ -4,7 +4,7 @@
   "dataset_url": "https://www.datosabiertos.gob.pe/dataset/estudiantes-undac-matriculados-por-semestre-y-asignatura-a%C3%B1o-2026",
   "resource_id": "b5211f97-d61c-4389-9bb7-d33944ec9bb1",
   "estado": "ok",
-  "nivel_usado": "url_en_vivo",
+  "nivel_usado": "url_catalogo",
   "columnas_detectadas": [
     "N°",
     "Nombres y Apellidos",
@@ -282,7 +282,7 @@
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-11-29T17:37:55Z",
+  "generado_en": "2026-12-14T00:44:37Z",
   "cambio_vs_corrida_anterior": {
     "tipo": "sin_cambio",
     "filas_antes": 7103,

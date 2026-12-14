@@ -93,7 +93,7 @@
     },
     {
       "null": [
-        "<script type=\"text/javascript\" nonce='TWMFtNfEv9tnSvC92iE7cQ'>//<![CDATA["
+        "<script type=\"text/javascript\" nonce='62kEM1xkqlhVOcAXZPr5eA'>//<![CDATA["
       ]
     },
     {
@@ -102,7 +102,7 @@
         "fShowButtons:true",
         "urlCdn:\"https://aadcdn.msftauth.net/shared/1.0/\"",
         "urlDefaultFavicon:\"https://aadcdn.msftauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico\"",
-        "urlPost:\"/59eb295b-ef81-4708-8888-5756316215ab/oauth2/authorize?client_id=00000003-0000-0ff1-ce00-000000000000\\u0026response_mode=form_post\\u0026ear_jwe_crypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUI0OFF0UVhUMk0wVVhvOVlha25wdk45bU95SDZtL0JlODM2OU80TWIrMkowdFNLcXZKbElhYnIyV2N2L2doVUU3N2ZYWmdISlU2SnBxYnZTclByQWQ2TUFVbkNoWlFJR3BGWVI4R2UvSzArY29hZkFYZk8wMGhKQ3o4TVBOV0w3QUFBQUJnb2w1cXBCM2hSR0syRjU0WnFid2JaYzU1alczQVpPY2M9In0%3d\\u0026ear_jwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1CNDhRdFFYVDJNMFVYbzlZYWtucHZOOW1PeUg2bS9CZTgzNjlPNE1iKzJKMHRTS3F2SmxJYWJyMldjdi9naFVFdz09IiwieSI6IkFBQUFNTDdmWFpnSEpVNkpwcWJ2U3JQckFkNk1BVW5DaFpRSUdwRllSOEdlL0swK2NvYWZBWGZPMDBoSkN6OE1QTldMN0E9PSIsImt0eSI6IkVDIn0%3d\\u0026spa_client_id=08e18876-6177-487e-b8b5-cf950c1e598c\\u0026client_info=1\\u0026response_type=code+id_token+spa_rt\\u0026resource=00000003-0000-0ff1-ce00-000000000000\\u0026scope=openid\\u0026nonce=DE5E56E1E92F00DED170372F71654A0DA5C38BCE20236966-1FB9315EF14B87AF0CB50481B6659125C675B74A159A08BDD0657C2A612C7718\\u0026redirect_uri=https%3a%2f%2fonpgobpe.sharepoint.com%2f_forms%2fdefault.aspx\\u0026state=OD0wJjMyPUFBTVRud0FBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVNMDR0Q1lkT1VwSG5yZk1XNjhPZ1JzQldDMCUyRm5vYkVKTUhrdTBLNk42d0k4bDl2RHB6Y2glMkI0bzhWVDd2Q3RVdU93c3NLWG9sd2liZmNZMUFycWxwMW9rU3Jrb0RpRmFkSWMlMkJ1NVRQWnJrQWVqZTdmOHk4ZWs1ZGtKaDY4NjQwbk9qa1Z0RllMTVAlMkJxMmNoSFF2M3I4RU1TeHJXRjJxc3hqWUd3eEdSODlFUEhSM09RcGJMN1RPZ3pjaVJ4dlVZcjdDcmppUmFZWlA1VlRleU5PWkdWWURrM1EwNjVYMEVaNFFJVG9HYWNha0ZtMVdqOXhZS3gzYktZcEJRTTQ0d0oxMEZiUmxBaEV1dUpFY0E5Z2M4ZXlDWHdzSURkYUpXd1VsV3NTZkh2MXBYJTJGbiUyQmRSNWYwVXlwVFN5U1E0ZXgwZTQ4ckdBSmVkbmR1JTJCUGdnYjJUUlNJa2V6MGlITnclM0QlM0Q\\u0026claims=%7b%22id_token%22%3a%7b%22xms_cc%22%3a%7b%22values%22%3a%5b%22CP1%22%5d%7d%7d%7d\\u0026wsucxt=1\\u0026cobrandid=11bd8083-87e0-41b5-bb78-0bc43c8a8e8a\\u0026client-request-id=f1ac53a2-8004-0000-6d71-aeb79a6612ae\\u0026sso_reload=True\"",
+        "urlPost:\"/59eb295b-ef81-4708-8888-5756316215ab/oauth2/authorize?client_id=00000003-0000-0ff1-ce00-000000000000\\u0026response_mode=form_post\\u0026ear_jwe_crypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUNWQW96bmhwSDNxdm85QjdLL25rTGVpRGtHbUFCaC9xQWI5WDhRM1hMOTdMR2pEaldHSjQzZzErNGpYZU1IQ1lpa0RPK1lwajlJQXA4VGhmUjZmRmNyVnJhdnhBS0pvYko2VGtxMkxnY2EvK0c1SmlEOXNXM2diTU1aSURFbVcyd0FBQUJqMHc5TVBjUjBUZERwQmQ4TkF0ejhyTEVtbkhsMGNVWkE9In0%3d\\u0026ear_jwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1DVkFvem5ocEgzcXZvOUI3Sy9ua0xlaURrR21BQmgvcUFiOVg4UTNYTDk3TEdqRGpXR0o0M2cxKzRqWGVNSENZZz09IiwieSI6IkFBQUFNQ2tETytZcGo5SUFwOFRoZlI2ZkZjclZyYXZ4QUtKb2JKNlRrcTJMZ2NhLytHNUppRDlzVzNnYk1NWklERW1XMnc9PSIsImt0eSI6IkVDIn0%3d\\u0026spa_client_id=08e18876-6177-487e-b8b5-cf950c1e598c\\u0026client_info=1\\u0026response_type=code+id_token+spa_rt\\u0026resource=00000003-0000-0ff1-ce00-000000000000\\u0026scope=openid\\u0026nonce=919ADC31B71A92A098363BC5C15A6291BDC6A8E28B896089-5E11640B010E4313C5ECAAE5C22E5684DF583669937D8312794B446C0CCBD804\\u0026redirect_uri=https%3a%2f%2fonpgobpe.sharepoint.com%2f_forms%2fdefault.aspx\\u0026state=OD0wJjMyPUFFNElBUklTQ2JDSjJwJTJCZyUyRmZCRkVaakhlbjFrUkJvWUdoUklKczN6S0R0YmpUckdGTUNFWkJHcHVhY011Q0lnY3NOV28xSTdyOUk0cVREY25TZHpPbGxxN2xmYUtqYXBNM3QlMkJLRjNDeHE4b1lNY25nWGJVN3luTXJVUFkxU3FzQWIyQzlFZzIzNEVsV1gzOGpLcURGVnNEd0N5ZmM4SHBVTXo4OFd5ZjglMkZDR2lJRVg0eTFXZVduaFBPQ0dyeE5wRjRwOHZ3WTA1Zkg3Y0taM2NFbTdSU3d2VGJodzN3SE5tZUE2a3RwcUtNZEljbkFUZ2dXRTFJN0hKWURvdHlteU9JOVlqOFJRcGlwNGQ4WklVNHFkZmJwQWN0VDFrZkdIM21oQnAzMHhnbkxKeVN4bHZpSGhxMUpYdTUyNjhjOXVqMkxJS1MzUGJ5ekpUUHpzOU0lMkZhQ1ZuU2ZhTlprTmJmbTBWaXpFdWpORGY4Z2d4YjQ3bWolMkZlQkprRkp3bzBSR0VIVWhkeFRCZUphYXNTUks0cFNUeHdlT1JzNU8zMlVUS1lmRzBsbFpMemo0THNUVDlnJTNEJTNE\\u0026claims=%7b%22id_token%22%3a%7b%22xms_cc%22%3a%7b%22values%22%3a%5b%22CP1%22%5d%7d%7d%7d\\u0026wsucxt=1\\u0026cobrandid=11bd8083-87e0-41b5-bb78-0bc43c8a8e8a\\u0026client-request-id=064758a2-2052-0000-73f0-4982be2c5ce5\\u0026sso_reload=True\"",
         "iPawnIcon:0",
         "sPOST_Username:\"\"",
         "fEnableNumberMatching:true",
@@ -122,9 +122,9 @@
         "fUseMsaSessionState:true",
         "fIsRemoteNGCSupported:true",
         "desktopSsoConfig:{\"isEdgeAnaheimAllowed\":true",
-        "iwaEndpointUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/sso?client-request-id=f1ac53a2-8004-0000-6d71-aeb79a6612ae\"",
-        "iwaSsoProbeUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/ssoprobe?client-request-id=f1ac53a2-8004-0000-6d71-aeb79a6612ae\"",
-        "iwaIFrameUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/iframe?client-request-id=f1ac53a2-8004-0000-6d71-aeb79a6612ae\\u0026isAdalRequest=False\"",
+        "iwaEndpointUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/sso?client-request-id=064758a2-2052-0000-73f0-4982be2c5ce5\"",
+        "iwaSsoProbeUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/ssoprobe?client-request-id=064758a2-2052-0000-73f0-4982be2c5ce5\"",
+        "iwaIFrameUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/iframe?client-request-id=064758a2-2052-0000-73f0-4982be2c5ce5\\u0026isAdalRequest=False\"",
         "iwaRequestTimeoutInMs:10000",
         "startDesktopSsoOnPageLoad:false",
         "progressAnimationTimeout:10000",
@@ -133,7 +133,7 @@
         "isSafariAllowed:true",
         "redirectUri:\"\"",
         "isIEAllowedForSsoProbe:true",
-        "edgeRedirectUri:\"https://autologon.microsoftazuread-sso.com/common/winauth/sso/edgeredirect?client-request-id=f1ac53a2-8004-0000-6d71-aeb79a6612ae\\u0026origin=login.microsoftonline.com\\u0026is_redirected=1\"",
+        "edgeRedirectUri:\"https://autologon.microsoftazuread-sso.com/common/winauth/sso/edgeredirect?client-request-id=064758a2-2052-0000-73f0-4982be2c5ce5\\u0026origin=login.microsoftonline.com\\u0026is_redirected=1\"",
         "isFlowTokenPassedInEdge:true}",
         "iSessionPullType:2",
         "fUseSameSite:true",
@@ -182,13 +182,13 @@
         "scid:1013",
         "hpgact:1800",
         "hpgid:6",
-        "apiCanary:\"PBgABDgEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzCAAAAAAAAphOBIRDIoes6m-ox5GvtlS5HljX907GXhPxKYVjUp0YQ2hgf_vdORZ5Rnysan5CSVoPus8lx_WT4R9-1Qg8uSMGFn4tAsa08-9-8-B4SAujWIv9RRXTJAYSl7HBekdmhm8bMgQz328dA1ckrnPKRcjsm-0bwm6DyGmbiKcDVfjDnns7DGqtr2S7yMwE2BAP8AeQib2iRwGa1zI4dUSBPTLxj04MTF7-KWmW5tX_QHIl4CizQKN0NhP4STqLnxuRVa3304NCEIiMiHT9IlKp54NXp3ZnG9X0Fn8-VzkLAIEIl3_ZFW3hxKDulfJX9kvf23nkWVxZCdtGUe_pSDFFMDSZ4HAmPL0gVjDHpXtx6792BpIHm7BR5q_IprtBs5HB6Xjrw2E9SS_yEzswyrJVjjHAK_D4MH6kzQhPEPUqngzAa3YFNtt7oxIAPalHJJW0wMYS372alhnCyozoRDflA-WC87AK5XkR4b8FB0Yw7pO6bZoqNXfax9MgjsvvZ8uXKtnslLnoJczJmffFzOJylh9QNAffgRSlrhhmZV35VP78Ma6gWrQCKE5ii7EPdRweZ30gS3stj_mWyzlpWv2AOBNtAUzj6d_8R-B5hiRlf2offKsDVcjO2fdzCE_WbVEfdyoy36i-GZ5w2RLQJg3j0ZEOZk2zosQbtICJBmaZzN6ytvbZ10nLX-dgzKwmi7Hjr_Q36LM5OkjPmrVdVSZoVd77SxzgNmzFGUCHjQUgyLa5B93hKkkISiXp8hKEko66IAA\"",
-        "canary:\"FzwCxx20PetTQ4WM5PwufwMJ2F28S365UlV7WTDbgQ0=8:1:CANARY:IbIfHyaCqXt/5QY70PU+oV5ofJ4X2FanYxe5I2KRMaY=\"",
+        "apiCanary:\"PBgABDgEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzCAAAAAAAse_xf3mn--8iHek6HwiJlQr79hdBwNmxbdEePGb5FH1I9A8HsmbVnQ6XDdXMgyIY-fhMrfhBRMGZZOp5yCXTpF_jAHVrk7KxjZueq93lYpaGCzgmqDB0t5gqdjQQh8ugAQN3Tl15QXfj7N2Gn1FSwLernyH80FcIdyGwv51QBIxlmnB6jcfnERnKoP3X-WLEF9T42LCK6lmSs7D-4LEP4dYA4NRbtj11Z8BAVNSNfNVk660agnk-9Xsw_YSHjQEWWLzGpmTGmk6WCjnrDXsryOytnh2ONKRvhNrWRtwG-YaX8SH7GYmVXPlwFDJylK8pocFPIiCVNIi_CHbVCDzfGiVP4j8-gZj8ATUkmyZ3tBXK37L_ceDCmJejfFNgOgSz19HisVhjWg_LEkIlA9_Yd2I4Aw8MLMhEfkefu-iYIITqWX-2Iz58x-MEWaT3ICpCPgC29KFdEXt-6bjq5wMYzGrmq2qyTMU8GLjhUxZpuZ1lePXjmy8qu4nFbkTjOkocw85ps3QW8vxdR1UOEoucI4in17OXpDHiGF7IP2_LNi6lQTLpa32tWvpFmKEE-YSHH6_ieaU1wrakPkIwY1Tf0lmEsNfa60QBuOckukK7h5Yci_Jy8zBG-e4sxZxn9TGly25odqgpIZXS9KDgBwXOXmw79eokfLfrTIoyVcbmbru99Fzc7xX_TshhIAXxh1oxhw9nPlJfvmCaE6HgSwvtTuB2_z5pRUOU_UzcdkeaPCZuDn7hMseOIc-s-Mydt18oIAA\"",
+        "canary:\"j1hWPldbXTJFT14GSI2dOLtYv48XuIIQXz0mvpT+E58=3:1:CANARY:dgR+zhKHZmc2yT4NH/MrYXhExVE8vDUsv7L1W8GjmsE=\"",
         "sCanaryTokenName:\"canary\"",
         "fSkipRenderingNewCanaryToken:false",
         "fEnableNewCsrfProtection:true",
-        "correlationId:\"f1ac53a2-8004-0000-6d71-aeb79a6612ae\"",
-        "sessionId:\"2055df06-4d40-47b1-910c-4db8414c1b00\"",
+        "correlationId:\"064758a2-2052-0000-73f0-4982be2c5ce5\"",
+        "sessionId:\"6d37f730-027d-4a7e-a282-9964a0c00800\"",
         "sRingId:\"R6\"",
         "locale:{\"mkt\":\"en-US\"",
         "lcid:1033}",
@@ -230,6 +230,7 @@
         ".login.microsoftonline.com]",
         "envErrorRedirect:true",
         "envErrorUrl:\"/common/handlers/enverror\"}",
+        "fFixLightStringStartsWith:true",
         "loader:{\"cdnRoots\":[\"https://aadcdn.msauth.net/\"",
         "https://aadcdn.msftauth.net/]",
         "logByThrowing:true",
@@ -241,9 +242,9 @@
         "1",
         "25611",
         "11]}",
-        "rt:\"2026-11-29T18:47:29\"",
-        "et:5",
-        "axv:\"4.380.442\"}",
+        "rt:\"2026-12-14T01:55:59\"",
+        "et:9",
+        "axv:\"4.380.467\"}",
         "clientEvents:{\"enabled\":true",
         "telemetryEnabled:true",
         "useOneDSEventApi:true",
@@ -266,11 +267,11 @@
         "END:\"end\"",
         "END_SSO:\"end-sso\"",
         "END_USERS:\"end-users\"}",
-        "nonce:\"AwABEgEAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwUAAAAAAHz8Q9ZHUvcKj5THDBaT3axhVBskpFZ-KO7HhiD1sNDQZVhgZqs_mRb15G09gIKqzxrsCaeghxLG5wrsjkOQVSQgAA\"",
+        "nonce:\"AwABEgEAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwUAAAAAAFrw3NPs65lLNj-C8CyoxVU6MSdxME4k_AQq-Nx9A-r7apzCpe0mZFUnW-ehzmHAe7zwnRX6IPDESysNKBtbd5EgAA\"",
         "overallTimeoutMs:4000",
         "reloadOnFailure:true",
         "telemetry:{\"type\":\"ChromeSsoTelemetry\"",
-        "nonce:\"AwABDwEAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwUAAAAAALIFal3py1Ixnql9ImGViWz3Tyf4zoKN2GtZHKMKSEuNjpz0vTDmRrZ6YslnVfwCt4n7gYQkpFS9SLzjztloUTJEwPVSXSOJWxYQaVyWhI0TIAA\"",
+        "nonce:\"AwABDwEAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwUAAAAAALln4rG1veDPJigEjCIOZRST2TRpg7BoC3WCJ9BzAPMyYmz6HWa5uO3i6YEqwrpZ6sagO2DgLQWbOTwthk-VWiGLAzek8MA4PVAG8xQ3WQPzIAA\"",
         "reportStates:[]}",
         "redirectEndStates:[\"end\"]",
         "cookieNames:{\"aadSso\":\"AADSSO\"",
@@ -295,12 +296,12 @@
     },
     {
       "null": [
-        "<script type=\"text/javascript\" nonce='TWMFtNfEv9tnSvC92iE7cQ'>//<![CDATA["
+        "<script type=\"text/javascript\" nonce='62kEM1xkqlhVOcAXZPr5eA'>//<![CDATA["
       ]
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-11-29T18:47:30Z",
+  "generado_en": "2026-12-14T01:55:59Z",
   "cambio_vs_corrida_anterior": {
     "tipo": "sin_cambio",
     "filas_antes": 63,
