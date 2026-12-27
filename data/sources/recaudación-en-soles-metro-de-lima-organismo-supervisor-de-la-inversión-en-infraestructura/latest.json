@@ -177,12 +177,12 @@
     }
   ],
   "muestra_parcial": false,
-  "generado_en": "2026-12-14T01:54:20Z",
+  "generado_en": "2026-12-27T17:09:33Z",
   "cambio_vs_corrida_anterior": {
-    "tipo": "aumento",
-    "filas_antes": 309,
+    "tipo": "sin_cambio",
+    "filas_antes": 314,
     "filas_despues": 314,
-    "diferencia": 5,
-    "diferencia_pct": 1.62
+    "diferencia": 0,
+    "diferencia_pct": 0.0
   }
 }

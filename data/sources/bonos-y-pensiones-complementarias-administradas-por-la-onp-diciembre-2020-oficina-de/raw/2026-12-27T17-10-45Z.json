@@ -1,0 +1,311 @@
+{
+  "dataset_id": "bonos-y-pensiones-complementarias-administradas-por-la-onp-diciembre-2020-oficina-de",
+  "titulo": "Bonos y pensiones complementarias administradas por la ONP Diciembre 2020 - [Oficina de Normalización Previsional -ONP]",
+  "dataset_url": "https://www.datosabiertos.gob.pe/dataset/bonos-y-pensiones-complementarias-administradas-por-la-onp-diciembre-2020-oficina-de",
+  "resource_id": "339f1004-fc69-4a2b-9a71-5aa9dc043efb",
+  "estado": "ok",
+  "nivel_usado": "url_en_vivo",
+  "columnas_detectadas": [],
+  "filas_leidas": 63,
+  "muestra": [
+    {
+      "null": [
+        "<!-- Copyright (C) Microsoft Corporation. All rights reserved. -->"
+      ]
+    },
+    {
+      "null": [
+        "<!DOCTYPE html>"
+      ]
+    },
+    {
+      "null": [
+        "<html>"
+      ]
+    },
+    {
+      "null": [
+        "<head>"
+      ]
+    },
+    {
+      "null": [
+        "    <title>Redirecting</title>"
+      ]
+    },
+    {
+      "null": [
+        "    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">"
+      ]
+    },
+    {
+      "null": [
+        "    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">"
+      ]
+    },
+    {
+      "null": [
+        "    <meta name=\"viewport\" content=\"width=device-width",
+        " initial-scale=1.0",
+        " maximum-scale=2.0",
+        " user-scalable=yes\">"
+      ]
+    },
+    {
+      "null": [
+        "    <meta http-equiv=\"Pragma\" content=\"no-cache\">"
+      ]
+    },
+    {
+      "null": [
+        "    <meta http-equiv=\"Expires\" content=\"-1\">"
+      ]
+    },
+    {
+      "null": [
+        "    <meta name=\"PageID\" content=\"BssoInterrupt\" />"
+      ]
+    },
+    {
+      "null": [
+        "    <meta name=\"SiteID\" content=\"\" />"
+      ]
+    },
+    {
+      "null": [
+        "    <meta name=\"ReqLC\" content=\"1033\" />"
+      ]
+    },
+    {
+      "null": [
+        "    <meta name=\"LocLC\" content=\"en-US\" />"
+      ]
+    },
+    {
+      "null": [
+        "    "
+      ]
+    },
+    {
+      "null": [
+        "<meta name=\"robots\" content=\"none\" />"
+      ]
+    },
+    {
+      "null": [
+        "<script type=\"text/javascript\" nonce='2PA4DcH0YTwZJpKhIVllcA'>//<![CDATA["
+      ]
+    },
+    {
+      "null": [
+        "$Config={\"iMaxStackForKnockoutAsyncComponents\":10000",
+        "fShowButtons:true",
+        "urlCdn:\"https://aadcdn.msftauth.net/shared/1.0/\"",
+        "urlDefaultFavicon:\"https://aadcdn.msftauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico\"",
+        "urlPost:\"/59eb295b-ef81-4708-8888-5756316215ab/oauth2/authorize?client_id=00000003-0000-0ff1-ce00-000000000000\\u0026response_mode=form_post\\u0026ear_jwe_crypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUc3cmUwVjRxVS9PZ1QwVnk4OTA0V0NZa2NsbjZYc3BKUW0zd1I2QTFEblg0QWZWVStzeDlab210NzVQTitQQ1pGZDB6VEQydjduSlZKSC9jMnkzOHFGeVdyMHFMQ25rVXk5L2d6VkxzNE8vN1pBTktFcDYwWFV4WmtBVHVxUVJFQUFBQUJqQms2WlJxOTNvY213Q3QycEZUOUJFR2JlVGtPNXBzVk09In0%3d\\u0026ear_jwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1HN3JlMFY0cVUvT2dUMFZ5ODkwNFdDWWtjbG42WHNwSlFtM3dSNkExRG5YNEFmVlUrc3g5Wm9tdDc1UE4rUENaQT09IiwieSI6IkFBQUFNRmQwelREMnY3bkpWSkgvYzJ5MzhxRnlXcjBxTENua1V5OS9nelZMczRPLzdaQU5LRXA2MFhVeFprQVR1cVFSRUE9PSIsImt0eSI6IkVDIn0%3d\\u0026spa_client_id=08e18876-6177-487e-b8b5-cf950c1e598c\\u0026client_info=1\\u0026response_type=code+id_token+spa_rt\\u0026resource=00000003-0000-0ff1-ce00-000000000000\\u0026scope=openid\\u0026nonce=9EBA464C4C480C5465BAE1F1E41EF9F2422D4E4F25A44841-D647E28FDE5E0A07762FCA7D7A834BC075743A0B54A3C69A84DAAC6740ABD2BC\\u0026redirect_uri=https%3a%2f%2fonpgobpe.sharepoint.com%2f_forms%2fdefault.aspx\\u0026state=OD0wJjMyPUFFNElBUklTQ2JDSjJwJTJCZyUyRmZCRkVaakhlbjFrUkJvWUdoUklKczN6S0R0YmpUckdGTUNFWkJHcHVhY011Q0lnMnlydnNQMVJOeFl6Q2NENUxOVmJjcTYwZkY2RGwlMkZ0dW56Um9PMGtvQWd5a3NLMlRHZnFhRVpwVUEzWjRVZUQ3TGh3Rko4eHklMkJocm5JJTJGTnc0TVZkbWhNckVZUDZWRlY4ajlEN3RXbWRsOEJoYW5objZFVlpYTmdpMHZhYk95bXU1YU9COWRPUVRhb0QyQVc0aVdhOGNFYW1GZm84TnU0QkFTOEhZcVlzSFVEU21veTBTd3ZMemlHQ2ZtS3ZYTGpqSHlteGJDMXZqYnNjYUxEMnB6YzFpSEVoSzE4dFhycFh4R2tiNU5WQzhhJTJCaW45NzBwZTFkc0lYdTV6NFAlMkY4VGxyVmRVcnZWbnlPdWhrJTJGdDR1alZIVjV6cHpqYU1MJTJCV0Y3NE9CMHNSYU5JJTJCbzBiZHUlMkZrczB3ME0wZjYzS25ERzZ1Tk13R0VMeDl2ZyUyRjBadFBDelRTJTJCQnB1djZ6TzFrZ2FhJTJGWFhjYzZrTWEzVWR0eDQ5dyUzRCUzRA\\u0026claims=%7b%22id_token%22%3a%7b%22xms_cc%22%3a%7b%22values%22%3a%5b%22CP1%22%5d%7d%7d%7d\\u0026wsucxt=1\\u0026cobrandid=11bd8083-87e0-41b5-bb78-0bc43c8a8e8a\\u0026client-request-id=88aa5ca2-20e2-0000-7528-3fe91d308540\\u0026sso_reload=True\"",
+        "iPawnIcon:0",
+        "sPOST_Username:\"\"",
+        "fEnableNumberMatching:true",
+        "stsErrorCode:\"50168\"",
+        "sFTName:\"flowToken\"",
+        "fEnableOneDSClientTelemetry:true",
+        "fEnableWebVitalsV2:true",
+        "dynamicTenantBranding:null",
+        "staticTenantBranding:null",
+        "oAppCobranding:{}",
+        "iBackgroundImage:4",
+        "fApplicationInsightsEnabled:false",
+        "iApplicationInsightsEnabledPercentage:0",
+        "urlSetDebugMode:\"https://login.microsoftonline.com/common/debugmode\"",
+        "fEnableCssAnimation:true",
+        "fAllowGrayOutLightBox:true",
+        "fUseMsaSessionState:true",
+        "fIsRemoteNGCSupported:true",
+        "desktopSsoConfig:{\"isEdgeAnaheimAllowed\":true",
+        "iwaEndpointUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/sso?client-request-id=88aa5ca2-20e2-0000-7528-3fe91d308540\"",
+        "iwaSsoProbeUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/ssoprobe?client-request-id=88aa5ca2-20e2-0000-7528-3fe91d308540\"",
+        "iwaIFrameUrlFormat:\"https://autologon.microsoftazuread-sso.com/{0}/winauth/iframe?client-request-id=88aa5ca2-20e2-0000-7528-3fe91d308540\\u0026isAdalRequest=False\"",
+        "iwaRequestTimeoutInMs:10000",
+        "startDesktopSsoOnPageLoad:false",
+        "progressAnimationTimeout:10000",
+        "isEdgeAllowed:false",
+        "minDssoEdgeVersion:\"17\"",
+        "isSafariAllowed:true",
+        "redirectUri:\"\"",
+        "isIEAllowedForSsoProbe:true",
+        "edgeRedirectUri:\"https://autologon.microsoftazuread-sso.com/common/winauth/sso/edgeredirect?client-request-id=88aa5ca2-20e2-0000-7528-3fe91d308540\\u0026origin=login.microsoftonline.com\\u0026is_redirected=1\"",
+        "isFlowTokenPassedInEdge:true}",
+        "iSessionPullType:2",
+        "fUseSameSite:true",
+        "isGlobalTenant:true",
+        "uiflavor:1001",
+        "fLoadStringCustomizationPromises:true",
+        "fUseAlternateTextForSwitchToCredPickerLink:true",
+        "fOfflineAccountVisible:false",
+        "fEnableUserStateFix:true",
+        "fShowAccessPassPeek:true",
+        "fUpdateSessionPollingLogic:true",
+        "fEnableShowPickerCredObservable:true",
+        "fFetchSessionsSkipDsso:true",
+        "fIsCiamUserFlowUxNewLogicEnabled:true",
+        "fUseNonMicrosoftDefaultBrandingForCiam:true",
+        "fRemoveCustomCss:true",
+        "fFixUICrashForApiRequestHandler:true",
+        "fShowUpdatedKoreanPrivacyFooter:true",
+        "fUsePostCssHotfix:true",
+        "fFixUserFlowBranding:true",
+        "fEnablePasskeyNullFix:true",
+        "fEnableRefreshCookiesFix:true",
+        "fEnableNativeBridgeBlockStateSync:true",
+        "fEnableWebNativeBridgeInterstitialUx:true",
+        "fEnableThisAppOnlyUxSupport:true",
+        "fEnableWindowParentingFix:true",
+        "fEnableNativeBridgeErrors:true",
+        "fEnableNativeBridgeErrorUpn:true",
+        "fEnableDomApiSuccessUpnFix:true",
+        "fEnableFidoReplayProtectionErrorHandling:true",
+        "fEnableFidoClientHintsFix:true",
+        "urlAcmaServerPath:\"https://login.microsoftonline.com\"",
+        "sTenantId:\"common\"",
+        "sMkt:\"en-US\"",
+        "fIsDesktop:true",
+        "fLogDisallowedCssProperties:true",
+        "fDisallowExternalFonts:true",
+        "fDisallowCssPositioning:true",
+        "fShowDebugDetailsAriaExpanded:true",
+        "fEnableStableEffectOnce:true",
+        "fPreventOtcFormDoubleSubmit:true",
+        "fEnableOtcInputAutofill:true",
+        "fEnableWebNativeBridgeLoadFix:true",
+        "fEnableWebNativeBridgeClientTelemetry:true",
+        "scid:1013",
+        "hpgact:1800",
+        "hpgid:6",
+        "apiCanary:\"PBgABDgEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzCAAAAAAACiHKAaGbJOyXSu1pDn72jD9MMc2AotUbK7VLDMejGMTvUDkx1Db57WQ-qYN6sHyYKGiJtONfqznHvT9uY6QD9kzsgtJLzw3dQ7d-Vmp5-c-UpBrhS5H_04OZLrtFg23rCt9-XHNHnz48cWlrMcyZA8oW5ZKMfWthkdgdW3_IXk2X6yS_I6fAO3BBCxigmJ7lutCXxboiDOBcXM9M-pLU8hHUjwt9_EhqDoZHHMRgj5FIfP4wRCXRElKqh7lZpttI_g1nAg00L4RSV3qkftMYTMHynLTYOqmfJd44-dxl83r4iTv18C-qrJVrW-ujmWP2ysxrxijWf_fYCZAKTqnjpp-Al5MR6_KqsbrVpwM8Xa-q4TOTMRpNQz22ItUUqkgdT-iAmhF2QD74MMcr-_OzcvUiS79HLzyb6cGNBASjJzPQR2iOuJQYGjWSoguJApxDhtV5pL8UF2PSvfP_SKA2-KPAQ8tJ50IclKJUJE00waCnWDlM68lQDiLh1fnVuSwKwozEtH2NBouMV5RB_mBVN78n7g-2_aORmeAeZC4RBo5cnI8-Cs_bfP3jYMFNaXOcDvTz1w1gX0DlnSGijE1WNidVw6ZRnRlLVDyOuwgjWWJGh0g8gACvV35PykyaUMQc-c97S7_CLmDOCLZdPq72wUlUr1DyB2NgQFMj_Aq4ISnJoW-6em_SlOSwvXSS3-9F_uO1o8fFjFDZ_xvP2HxgUnSCMqR6OMMW6PypjUGTlYfi1uRwt-BAkBt9PUJyu2A_IAA\"",
+        "canary:\"bR54RjeenoQQzQgcpSOLcW3Kea6ZRxFZ/bvDJw+40Jk=1:1:CANARY:cnmZpCcTQjuKx7jHWU7zXBcN+5OgNvju+Uk2EUO4wAk=\"",
+        "sCanaryTokenName:\"canary\"",
+        "fSkipRenderingNewCanaryToken:false",
+        "fEnableNewCsrfProtection:true",
+        "correlationId:\"88aa5ca2-20e2-0000-7528-3fe91d308540\"",
+        "sessionId:\"d4993d76-f943-4483-8de7-01353a1c3b01\"",
+        "sRingId:\"R5\"",
+        "locale:{\"mkt\":\"en-US\"",
+        "lcid:1033}",
+        "slMaxRetry:2",
+        "slReportFailure:true",
+        "strings:{\"desktopsso\":{\"authenticatingmessage\":\"Trying to sign you in\"}}",
+        "enums:{\"ClientMetricsModes\":{\"None\":0",
+        "SubmitOnPost:1",
+        "SubmitOnRedirect:2",
+        "InstrumentPlt:4}}",
+        "urls:{\"instr\":{\"pageload\":\"https://login.microsoftonline.com/common/instrumentation/reportpageload\"",
+        "dssostatus:\"https://login.microsoftonline.com/common/instrumentation/dssostatus\"}}",
+        "browser:{\"ltr\":1",
+        "Chrome:1",
+        "_Win:1",
+        "_M124:1",
+        "_D0:1",
+        "Full:1",
+        "Win81:1",
+        "RE_WebKit:1",
+        "b:{\"name\":\"Chrome\"",
+        "major:124",
+        "minor:0}",
+        "os:{\"name\":\"Windows\"",
+        "version:\"10.0\"}",
+        "V:\"124.0\"}",
+        "watson:{\"url\":\"/common/handlers/watson\"",
+        "bundle:\"https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watson.min_82o5oyf7tvyeotpacdeksw2.js\"",
+        "sbundle:\"https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watsonsupportwithjquery.3.5.min_dc940oomzau4rsu8qesnvg2.js\"",
+        "fbundle:\"https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/frameworksupport.min_w_45wzfqh6itn8s9ru_amw2.js\"",
+        "resetErrorPeriod:5",
+        "maxCorsErrors:-1",
+        "maxInjectErrors:5",
+        "maxErrors:10",
+        "maxTotalErrors:3",
+        "expSrcs:[\"https://login.microsoftonline.com\"",
+        "https://aadcdn.msauth.net/",
+        "https://aadcdn.msftauth.net/",
+        ".login.microsoftonline.com]",
+        "envErrorRedirect:true",
+        "envErrorUrl:\"/common/handlers/enverror\"}",
+        "fFixLightStringStartsWith:true",
+        "loader:{\"cdnRoots\":[\"https://aadcdn.msauth.net/\"",
+        "https://aadcdn.msftauth.net/]",
+        "logByThrowing:true",
+        "enableReactCdnAndWatsonFixes:true}",
+        "serverDetails:{\"slc\":\"ProdSlices\"",
+        "dc:\"WUS3\"",
+        "ri:\"PH1XXXX\"",
+        "ver:{\"v\":[2",
+        "1",
+        "25901",
+        "4]}",
+        "rt:\"2026-12-27T17:10:45\"",
+        "et:5",
+        "axv:\"4.380.495\"}",
+        "clientEvents:{\"enabled\":true",
+        "telemetryEnabled:true",
+        "useOneDSEventApi:true",
+        "flush:60000",
+        "autoPost:true",
+        "autoPostDelay:1000",
+        "minEvents:1",
+        "maxEvents:1",
+        "pltDelay:500",
+        "appInsightsConfig:{\"instrumentationKey\":\"69adc3c768bd4dc08c19416121249fcc-66f1668a-797b-4249-95e3-6c6651768c28-7293\"",
+        "webAnalyticsConfiguration:{\"autoCapture\":{\"jsError\":true}}}",
+        "defaultEventName:\"IDUX_ESTSClientTelemetryEvent_WebWatson\"",
+        "serviceID:3",
+        "endpointUrl:\"\"}",
+        "fApplyAsciiRegexOnInput:true",
+        "country:\"CA\"",
+        "fBreakBrandingSigninString:true",
+        "bsso:{\"states\":{\"START\":\"start\"",
+        "INPROGRESS:\"in-progress\"",
+        "END:\"end\"",
+        "END_SSO:\"end-sso\"",
+        "END_USERS:\"end-users\"}",
+        "nonce:\"OP.CAEQlY3F2QYaIKZA_PfWonw2ir6s6LXqQp3kzE3QIGZyPmNgMC8MYr-qIhADAAEAAAAAAAMA7P8FAPT_.4mEX9S3_F1dmQcNEmjWGOS7rQzmHFVl19p4MJe6sYZU.Vk7yIfYiqVPGJtsGtGOI8OQsUFm12yiU41MZmmSk12M\"",
+        "overallTimeoutMs:4000",
+        "reloadOnFailure:true",
+        "telemetry:{\"type\":\"ChromeSsoTelemetry\"",
+        "nonce:\"AwABDwEAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwUAAAAAAFFiBCfyqIwLODWQC8WS66y9ghF0ASYVI1xESatq54iGZc1-fHGWYMrn4aBrWmZw5V-r4uV1jTFs9BNNhpWHlMD8hG1dnR4G4sNsS6aH295wIAA\"",
+        "reportStates:[]}",
+        "redirectEndStates:[\"end\"]",
+        "cookieNames:{\"aadSso\":\"AADSSO\"",
+        "winSso:\"ESTSSSO\"",
+        "ssoTiles:\"ESTSSSOTILES\"",
+        "ssoPulled:\"SSOCOOKIEPULLED\"",
+        "userList:\"ESTSUSERLIST\"}",
+        "enabled:true",
+        "type:\"chrome\"",
+        "reason:\"Pull is needed\"}",
+        "urlNoCookies:\"https://login.microsoftonline.com/cookiesdisabled\"",
+        "fTrimChromeBssoUrl:true",
+        "inlineMode:5",
+        "fShowCopyDebugDetailsLink:true",
+        "fTenantBrandingCdnAddEventHandlers:true};"
+      ]
+    },
+    {
+      "null": [
+        "//]]></script> "
+      ]
+    },
+    {
+      "null": [
+        "<script type=\"text/javascript\" nonce='2PA4DcH0YTwZJpKhIVllcA'>//<![CDATA["
+      ]
+    }
+  ],
+  "muestra_parcial": false,
+  "generado_en": "2026-12-27T17:10:45Z",
+  "cambio_vs_corrida_anterior": {
+    "tipo": "sin_cambio",
+    "filas_antes": 63,
+    "filas_despues": 63,
+    "diferencia": 0,
+    "diferencia_pct": 0.0
+  }
+}

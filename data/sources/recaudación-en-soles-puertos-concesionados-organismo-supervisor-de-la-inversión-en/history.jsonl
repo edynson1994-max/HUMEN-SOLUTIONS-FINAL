@@ -13,3 +13,4 @@
 {"fecha": "2026-11-15T17:20:51Z", "estado": "ok", "filas": 2389, "nivel_usado": "url_en_vivo", "cambio": {"tipo": "sin_cambio", "filas_antes": 2389, "filas_despues": 2389, "diferencia": 0, "diferencia_pct": 0.0}}
 {"fecha": "2026-11-29T18:45:34Z", "estado": "ok", "filas": 2389, "nivel_usado": "url_en_vivo", "cambio": {"tipo": "sin_cambio", "filas_antes": 2389, "filas_despues": 2389, "diferencia": 0, "diferencia_pct": 0.0}}
 {"fecha": "2026-12-14T01:54:18Z", "estado": "ok", "filas": 2395, "nivel_usado": "url_en_vivo", "cambio": {"tipo": "aumento", "filas_antes": 2389, "filas_despues": 2395, "diferencia": 6, "diferencia_pct": 0.25}}
+{"fecha": "2026-12-27T17:09:31Z", "estado": "ok", "filas": 2395, "nivel_usado": "url_en_vivo", "cambio": {"tipo": "sin_cambio", "filas_antes": 2395, "filas_despues": 2395, "diferencia": 0, "diferencia_pct": 0.0}}

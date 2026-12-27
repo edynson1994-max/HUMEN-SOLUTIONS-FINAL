@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-20T15:24:01Z",
+  "generado_en": "2026-12-27T17:13:42Z",
   "catalogo": {
     "categoria": "Economía y Finanzas",
     "total_datasets_portal": 4651,
@@ -85,77 +85,16 @@
     ]
   },
   "variaciones": {
-    "total_con_variacion_detectada": 6,
-    "ranking_mayor_aumento_pct": [
-      {
-        "dataset_id": "recaudación-en-soles-metro-de-lima-organismo-supervisor-de-la-inversión-en-infraestructura",
-        "titulo": "Recaudación en Soles - METRO DE LIMA - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 309,
-        "filas_despues": 314,
-        "diferencia": 5,
-        "diferencia_pct": 1.62
-      },
-      {
-        "dataset_id": "recaudación-en-soles-carreteras-organismo-supervisor-de-la-inversión-en-infraestructura-de",
-        "titulo": "Recaudación en Soles - CARRETERAS- Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público - OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 64714,
-        "filas_despues": 65718,
-        "diferencia": 1004,
-        "diferencia_pct": 1.55
-      },
-      {
-        "dataset_id": "recaudación-en-soles-ferrocarril-organismo-supervisor-de-la-inversión-en-infraestructura-de",
-        "titulo": "Recaudación en Soles - FERROCARRIL - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 761,
-        "filas_despues": 772,
-        "diferencia": 11,
-        "diferencia_pct": 1.45
-      },
-      {
-        "dataset_id": "recaudación-en-dólares-aeropuertos-organismo-supervisor-de-la-inversión-en-infraestructura",
-        "titulo": "Recaudación en Dólares - AEROPUERTOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 45349,
-        "filas_despues": 45896,
-        "diferencia": 547,
-        "diferencia_pct": 1.21
-      },
-      {
-        "dataset_id": "recaudación-en-dolares-puertos-concesionados-organismo-supervisor-de-la-inversión-en",
-        "titulo": "Recaudación en Dolares - PUERTOS CONCESIONADOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 4028,
-        "filas_despues": 4066,
-        "diferencia": 38,
-        "diferencia_pct": 0.94
-      },
-      {
-        "dataset_id": "recaudación-en-soles-puertos-concesionados-organismo-supervisor-de-la-inversión-en",
-        "titulo": "Recaudación en Soles - PUERTOS CONCESIONADOS - Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público – OSITRAN",
-        "entidad": "Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público  - OSITRAN",
-        "tipo": "aumento",
-        "filas_antes": 2389,
-        "filas_despues": 2395,
-        "diferencia": 6,
-        "diferencia_pct": 0.25
-      }
-    ],
+    "total_con_variacion_detectada": 0,
+    "ranking_mayor_aumento_pct": [],
     "ranking_mayor_disminucion_pct": []
   },
   "tendencias": {
     "ventana_corridas": 5,
     "conteo": {
-      "creciente": 7,
+      "creciente": 6,
       "decreciente": 0,
-      "estable": 227,
+      "estable": 228,
       "insuficiente_historial": 271
     }
   },
