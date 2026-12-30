@@ -4,8 +4,8 @@
   "dataset_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
   "tipo_cambio": {
     "periodo": "28.Dic.26",
-    "compra": 3.497,
-    "venta": 3.499,
+    "compra": 3.499,
+    "venta": 3.497,
     "unidad": "S/ por US$",
     "descripcion": "Tipo de cambio interbancario, BCRP"
   },
@@ -26,5 +26,5 @@
     "tasa_referencia",
     "inflacion"
   ],
-  "generado_en": "2026-12-29T20:40:37Z"
+  "generado_en": "2026-12-30T22:29:40Z"
 }
